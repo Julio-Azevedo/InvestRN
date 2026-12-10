@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Bases de dados locais
+/data/
+
+# Variaveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Aplicacao web
+node_modules/
+dist/
+dist-ssr/
+
+# Arquivos compactados
+*.zip
+*.7z
+*.rar
+
+# Arquivos temporarios
+*.log
+.DS_Store
+Thumbs.db
