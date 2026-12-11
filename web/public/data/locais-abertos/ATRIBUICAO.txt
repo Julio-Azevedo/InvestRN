@@ -1,0 +1,6 @@
+Overture Maps Foundation, https://overturemaps.org/ — Places, edição fornecida em dezembro de 2026. Dados transformados: seleção por categorias e confiança, deduplicação aproximada, recorte municipal e associação a setores censitários. Não há garantia de precisão ou funcionamento.
+Fontes e condições completas: https://docs.overturemaps.org/attribution/#places
+CDLA Permissive 2.0 (incluindo Meta, Microsoft e demais provedores identificados no campo fontes): https://cdla.dev/permissive-2-0/
+AllThePlaces: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Foursquare: Copyright 2024 Foursquare Labs, Inc. All rights reserved. Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0 ; transformado para o esquema Overture (2026-03-18) e recortado pelo InvestRN. Avisos originais: https://opensource.foursquare.com/ (consulte o NOTICE indicado na página de atribuição da Overture).
+IBGE: Malha municipal 2025 e setores censitários e população Censo 2022, https://www.ibge.gov.br/ .

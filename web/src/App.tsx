@@ -16,6 +16,7 @@ function App() {
   const [erroMunicipios, setErroMunicipios] = useState(false);
   const [preferencias, setPreferencias] =
     useState<number[]>(preferenciasIniciais);
+  const [municipioPerfil, setMunicipioPerfil] = useState("");
   const [segmentoId, setSegmentoId] = useState("academias");
   useEffect(() => {
     let ativo = true;
@@ -97,12 +98,15 @@ function App() {
               onSegmento={setSegmentoId}
               onAplicarPreferencias={setPreferencias}
               municipioReferencia={municipioSelecionado}
+              onVerPerfil={(codigo) => { setMunicipioPerfil(codigo); navegar("perfil-municipal"); }}
             />
           )}
           {paginaAtual === "perfil-municipal" && (
             <PerfilMunicipal
-              key={municipioSelecionado}
-              municipioReferencia={municipioSelecionado}
+              key={municipioPerfil || municipioSelecionado}
+              municipioReferencia={municipioPerfil || municipioSelecionado}
+              segmentoId={segmentoId}
+              onSegmento={setSegmentoId}
               onAnalisarSegmento={(id) => {
                 setSegmentoId(id);
                 navegar("oportunidades");
