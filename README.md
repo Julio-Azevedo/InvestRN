@@ -67,5 +67,3 @@ O InvestRN auxilia na tomada de decisão, mas não substitui uma pesquisa de mer
 ---
 
 Desenvolvido por [Julio Azevedo](https://github.com/Julio-Azevedo).
-
-Projeto acadêmico — Sistemas de Apoio à Decisão (DCT2403).
